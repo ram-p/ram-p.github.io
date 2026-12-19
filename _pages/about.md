@@ -20,7 +20,7 @@ Some of my other work has involved multi-agent reinforcement learning and the us
 
 I received the [Joan and Lalit Bahl Fellowship](https://ece.illinois.edu/academics/grad/fellowships/bahl) for two years between 2024 and 2026, and was a finalist of the IFAC Young Author Award in 2025. I received my MS in Electrical and Computer Engineering at the University of Michigan, Ann Arbor where I worked with [Peter Seiler](https://seiler.engin.umich.edu/) on analyzing the effect of varying step sizes on the convergence and noise amplification of gradient descent.
 
-You can find my CV [here](https://ram-p.github.io/files/CV_RP_Nov26.pdf), and my Google Scholar page [here](https://scholar.google.com/citations?user=YtKKnAEAAAAJ&hl=en).
+You can find my CV [here](https://ram-p.github.io/files/CV_RP_Dec26.pdf), and my Google Scholar page [here](https://scholar.google.com/citations?user=YtKKnAEAAAAJ&hl=en).
 
 **Contact:** 360 Coordinated Science Laboratory, Urbana, IL 61801, USA. \
 **Email:** ramp3 \[at\] illinois \[dot\] edu
@@ -41,8 +41,10 @@ PES University, Bengaluru, India. \
 Advisors: Rajini Makam and Koshy George \
 Capstone Project: _Adaptive Iterative Learning Control_
 
-News
+Recent News
 ------
+
+- December 18, 2026 — I was at the [65th IEEE Conference on Decision and Control](https://cdc2026.ieeecss.org/) this week, presenting our paper ["Finite-time Reachability for Constrained, Partially Uncontrolled Nonlinear Systems"](https://arxiv.org/abs/2604.08327), and a poster on my broad research theme of **"Scalable and Resilient Autonomy"** at the "Meet the Faculty Candidates Poster Session".
 
 - November 5, 2026 — I will be a Graduate Teaching Assistant for _AE 598 AAO: Autonomy Against the Odds_ in the Spring 2027 semester.
 
@@ -67,11 +69,3 @@ News
 - April 2, 2026 — Submitted three papers; see the [Publications](https://ram-p.github.io/publications/) section for more information.
 
 - March 25, 2026 — I passed my [preliminary examination](https://ece.illinois.edu/academics/grad/msphd-manual/phd#prelim) today, and am in the final stage of my PhD!
-
-- February 25, 2026 — We successfully conducted the [2026 CSL Student Conference](https://studentconference.csl.illinois.edu/), where I was a chair for the _Robotics and Control_ Session.
-
-- January 29, 2026 — I will be a Graduate Teaching Assistant for _AE 498 ARO: Advanced Review of Basic Mathematics_ this semester.
-
-- January 6, 2026 — Our paper ["Approximate Energetic Resilience of Nonlinear Systems under Partial Loss of Control Authority"](https://arxiv.org/abs/2502.07603) has been accepted as a brief paper in _Automatica_!
-
-- December 13, 2025 — I was at the [64th IEEE Conference on Decision and Control (CDC)](https://cdc2025.ieeecss.org/) this week, presenting our paper ["Mode-Prefix-Based Control of Switched Linear Systems with Applications to Fault Tolerance"](https://arxiv.org/abs/2505.13105).

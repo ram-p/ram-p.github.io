@@ -36,7 +36,7 @@ Conference Papers
 
 - **R. Padmanabhan** and M. Ornik, "Finite-time Reachability for Constrained, Partially Uncontrolled Nonlinear Systems," in _65th IEEE Conference on Decision and Control (CDC)_, Honolulu, HI, USA, Dec. 2026. \[Available at [arXiv:2604.08327](https://arxiv.org/abs/2604.08327)\]
 
-- G. Puthumanaillam\*, **R. Padmanabhan**\*, J. Fuentes, N. Cruz, P. Padrao, R. Hernandez, H. Jiang, W. Schafer, L. Bobadilla, and M. Ornik, "Online Learning of Deceptive Policies under Intermittent Observation," in _2025 IEEE/RSJ International Conference on Intelligent Robots & Systems (IROS)_, Pittsburgh, PA, USA, Sep. 2026. \[Available at [arXiv:2509.14453](https://arxiv.org/abs/2509.14453)\]
+- G. Puthumanaillam\*, **R. Padmanabhan**\*, J. Fuentes, N. Cruz, P. Padrao, R. Hernandez, H. Jiang, W. Schafer, L. Bobadilla, and M. Ornik, ["Online Learning of Deceptive Policies under Intermittent Observation,"](https://ieeexplore.ieee.org/document/11777019) in _2025 IEEE/RSJ International Conference on Intelligent Robots & Systems (IROS)_, Pittsburgh, PA, USA, Sep. 2026. \[Available at [arXiv:2509.14453](https://arxiv.org/abs/2509.14453)\]
 
 - S. A. Dinkar, **R. Padmanabhan**, A. Clarke, P.-O. Gutman, and M. Ornik, ["Analysis of the Unscented Transform Controller for Systems with Bounded Nonlinearities,"](https://www.sciencedirect.com/science/article/pii/S2405896325029623) in _5th Modeling, Estimation and Control Conference (MECC)_, Pittsburgh, PA, USA, Oct. 2025. \[Available at [arXiv:2504.08579](https://arxiv.org/abs/2504.08579)\]
 
